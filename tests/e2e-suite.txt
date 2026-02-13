@@ -1,0 +1,43 @@
+# End-to-End E-commerce Test Suite
+# This file demonstrates multiple test scenarios in a single file
+
+### Test Case: User Login
+Open "https://www.saucedemo.com/"
+Enter "standard_user" into "Username"
+Enter "secret_sauce" into "Password"
+Click "Login"
+Wait for 2 seconds
+Verify "Products" is visible
+
+### Test Case: Product Selection
+Click "Sauce Labs Backpack"
+Wait for 1 seconds
+Verify "Sauce Labs Backpack" is visible
+Click "Add to cart"
+Wait for 1 seconds
+Click "Back to products"
+
+### Test Case: Shopping Cart
+Click "shopping_cart_container"
+Wait for 2 seconds
+Verify "Your Cart" is visible
+Verify "Sauce Labs Backpack" is visible
+
+### Test Case: Checkout Process
+Click "Checkout"
+Wait for 1 seconds
+Enter "John" into "First Name"
+Enter "Doe" into "Last Name"
+Enter "12345" into "Zip"
+Click "Continue"
+Wait for 2 seconds
+
+### Test Case: Order Review
+Verify "Checkout: Overview" is visible
+Verify "Sauce Labs Backpack" is visible
+Click "Finish"
+Wait for 2 seconds
+
+### Test Case: Order Confirmation
+Verify "Thank you for your order!" is visible
+Verify "Your order has been dispatched" is visible

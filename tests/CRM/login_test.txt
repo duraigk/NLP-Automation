@@ -1,0 +1,18 @@
+#CRM Login Tests
+
+### Test Case: Login Test
+Open "https://stagpsp.1mg.com"
+Enter "vignesh.bharani@1mg.com" into "Work Email Id"
+Enter "Dec@2025" into "Password"
+Click "Get OTP"
+Wait for "Enter the verification code here" to be visible
+Enter "123456" into "otp"
+Click "Continue"
+Wait for "Choose Role" to be visible
+Click "Choose Role"
+Select "Pfizer PAP Executive"
+Click "Continue"
+
+### Test Case: Logout Test
+Click "css=button.sidebar-trigger-custom"
+Click "Logout"

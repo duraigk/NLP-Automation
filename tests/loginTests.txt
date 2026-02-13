@@ -1,0 +1,10 @@
+# Login page tests
+
+### Test Case: Login Test
+Open "https://stagdropletadmin.1mg.com"
+Enter "testadmin@gmail.com" into "Email"
+Click "Send OTP"
+Wait for 2 seconds
+Enter "123456" into "Enter OTP"
+click "Submit OTP"
+Verify "Home" is visible

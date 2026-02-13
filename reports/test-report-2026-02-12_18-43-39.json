@@ -1,0 +1,105 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-12T13:13:39.294Z",
+    "testName": "Login page tests",
+    "environment": "development",
+    "sourceFile": "tests/loginTests.txt"
+  },
+  "parsing": {
+    "totalSteps": 7,
+    "parsedSteps": 7,
+    "failedSteps": 0,
+    "errors": []
+  },
+  "execution": {
+    "totalSteps": 7,
+    "passedSteps": 7,
+    "failedSteps": 0,
+    "skippedSteps": 0,
+    "executionTime": 8037,
+    "steps": [
+      {
+        "stepNumber": 1,
+        "action": "open",
+        "rawText": "Open \"https://stagdropletadmin.1mg.com\"",
+        "status": "passed",
+        "startTime": 1770902011257,
+        "endTime": 1770902012743,
+        "duration": 1486,
+        "error": null,
+        "screenshot": null
+      },
+      {
+        "stepNumber": 2,
+        "action": "type",
+        "rawText": "Enter \"testadmin@gmail.com\" into \"Email\"",
+        "status": "passed",
+        "startTime": 1770902012743,
+        "endTime": 1770902013808,
+        "duration": 1065,
+        "error": null,
+        "screenshot": null
+      },
+      {
+        "stepNumber": 3,
+        "action": "click",
+        "rawText": "Click \"Send OTP\"",
+        "status": "passed",
+        "startTime": 1770902013809,
+        "endTime": 1770902015100,
+        "duration": 1291,
+        "error": null,
+        "screenshot": null
+      },
+      {
+        "stepNumber": 4,
+        "action": "wait",
+        "rawText": "Wait for 2 seconds",
+        "status": "passed",
+        "startTime": 1770902015100,
+        "endTime": 1770902017104,
+        "duration": 2004,
+        "error": null,
+        "screenshot": null
+      },
+      {
+        "stepNumber": 5,
+        "action": "type",
+        "rawText": "Enter \"123456\" into \"Enter OTP\"",
+        "status": "passed",
+        "startTime": 1770902017105,
+        "endTime": 1770902018148,
+        "duration": 1043,
+        "error": null,
+        "screenshot": null
+      },
+      {
+        "stepNumber": 6,
+        "action": "click",
+        "rawText": "click \"Submit OTP\"",
+        "status": "passed",
+        "startTime": 1770902018148,
+        "endTime": 1770902019269,
+        "duration": 1121,
+        "error": null,
+        "screenshot": null
+      },
+      {
+        "stepNumber": 7,
+        "action": "verify",
+        "rawText": "Verify \"Home\" is visible",
+        "status": "passed",
+        "startTime": 1770902019269,
+        "endTime": 1770902019293,
+        "duration": 24,
+        "error": null,
+        "screenshot": null
+      }
+    ]
+  },
+  "summary": {
+    "status": "PASSED",
+    "successRate": "100.0",
+    "duration": "8.04s"
+  }
+}

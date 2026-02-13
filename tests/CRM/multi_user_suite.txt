@@ -1,0 +1,15 @@
+# Multiple Users Test Suite
+
+### Test Case: Test with User 1
+Call "login_with_params.txt" with email="vignesh.bharani@1mg.com", password="Dec@2025"
+Click "Plus button"
+Wait for "Patient Form" to be visible
+
+### Test Case: Test with User 2
+Call "login_with_params.txt" with email="admin@1mg.com", password="Admin@123"
+Verify "Admin Dashboard" is visible
+
+### Test Case: Test with User 3
+Call "login_with_params.txt" with email="test.user@1mg.com", password="Test@2025"
+Click "Reports"
+Wait for "Reports Page" to be visible

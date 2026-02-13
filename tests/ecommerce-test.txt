@@ -1,0 +1,16 @@
+# Sample Test Case: E-commerce Search
+# Demonstrates search and verification
+
+Open "https://www.saucedemo.com/"
+
+Enter "standard_user" into "Username"
+Enter "secret_sauce" into "Password"
+
+Click "Login"
+
+Wait for 3 seconds
+
+Verify "Products" is visible
+
+# This would fail intentionally for demo purposes
+# Verify "Nonexistent Element" is visible

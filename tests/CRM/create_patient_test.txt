@@ -1,0 +1,5 @@
+# Create Patient Test
+
+Call "login_with_params.txt" with email="vignesh.bharani@1mg.com", password="Dec@2025"
+Click "Plus button"
+Wait for "Patient Form" to be visible

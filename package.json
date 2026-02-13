@@ -1,0 +1,30 @@
+{
+  "name": "plain-language-automation",
+  "version": "1.0.0",
+  "description": "A lightweight framework that converts plain English test steps into executable Playwright automation",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node src/index.js tests/sample-test.txt",
+    "test:simple": "node src/index.js tests/simple-suite.txt",
+    "test:e2e": "node src/index.js tests/e2e-suite.txt",
+    "test:ecommerce": "node src/index.js tests/ecommerce-test.txt",
+    "test:crm-login": "node src/index.js tests/CRM/login_test.txt",
+    "install:browsers": "npx playwright install"
+  },
+  "keywords": [
+    "automation",
+    "testing",
+    "playwright",
+    "plain-language",
+    "test-automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

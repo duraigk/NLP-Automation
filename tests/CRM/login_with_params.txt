@@ -1,0 +1,12 @@
+Open "https://dionepsp.1mg.com"
+Enter "${email}" into "Work Email Id"
+Enter "${password}" into "Password"
+Click "Get OTP"
+Wait for "Enter the verification code here" to be visible
+Enter "123456" into "otp"
+Click "Continue"
+Wait for "Choose Role" to be visible
+Click "Choose Role"
+Select "Vision Care PAP Executive"
+Click "Continue"
+Wait for "Dashboard" to be visible

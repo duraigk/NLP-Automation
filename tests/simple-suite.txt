@@ -1,0 +1,21 @@
+# Simple End-to-End Test Suite Example
+# Demonstrates multiple test scenarios in a single file
+
+### Test Case: Homepage Navigation
+Open "https://the-internet.herokuapp.com/"
+Wait for 2 seconds
+Verify "Available Examples" is visible
+
+### Test Case: Login Test
+Open "https://the-internet.herokuapp.com/login"
+Enter "tomsmith" into "Username"
+Enter "SuperSecretPassword!" into "Password"
+Click "Login"
+Wait for 2 seconds
+Verify "Secure Area" is visible
+
+### Test Case: Form Authentication
+Verify "You logged into a secure area!" is visible
+Click "Logout"
+Wait for 1 seconds
+Verify "Login Page" is visible

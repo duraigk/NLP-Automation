@@ -1,0 +1,27 @@
+# Sample Test Case: Login Flow
+# This demonstrates the supported grammar for plain language automation
+
+# Navigation
+Open "https://the-internet.herokuapp.com/login"
+
+# Wait for page load
+Wait for 2 seconds
+
+# Input fields
+Enter "tomsmith" into "Username"
+Enter "SuperSecretPassword!" into "Password"
+
+# Click action
+Click "Login"
+
+# Wait for navigation
+Wait for 3 seconds
+
+# Verification
+Verify "Secure Area" is visible
+Verify "You logged into a secure area!" is visible
+
+# Optional: Logout
+Click "Logout"
+Wait for 2 seconds
+Verify "Login Page" is visible
